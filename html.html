@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AS20240494-My Portfolio</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand font-weight-bold" href="#">PORTFOLIO</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link px-3" href="#aboutme">About me</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  
+
+  <section id="aboutme" class="hero">
+  <div class="hero-left">
+    <h2>Hello, I'm</h2>
+    <h1 class="name">Ushani Palihena</h1>
+    <h3>Undergraduate Student</h3>
+    <p class="summary">
+      I am an undergraduate student at the University of Sri Jayewardenepura, passionate about developing practical software solutions and continuously improving my skills in programming and web development.
+    </p>
+    
+    <div class="buttons">
+      <a href="#projects" class="btn">More about me</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img src="kavisha.jpg" alt="Portfolio Photo">
+  </div>
+  </section>
+<br><br><hr >
+<section id="skills" class="skills">
+  <h4><b>SKILLS</b></h4>
+  
+  <div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">HTML</h5>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">CSS</h5>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">C Programming</h5>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">PYTHON</h5>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<br><br>
+
+<hr >
+<section id="projects" class="projects">
+  <h4><b>PROJECTS</b></h4>
+  <table class="table table-hover">
+ 
+  <thead>
+    <tr>
+      <th scope="col">Project Name</th>
+      <th scope="col">Description</th>
+      <th scope="col">Technology Used</th>
+      <th scope="col">Preview</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Portfolio website</th>
+      <td>A personal website to showcase my skills and projects.</td>
+      <td>HTML,CSS</td>
+      <td><img src="one.png" alt="portfolioWebsite"></td>
+    </tr>
+    <tr>  
+      <th scope="row">Simple Calculator</th>
+      <td>A Python program that performs basic arithmetic operations such as addition, subtraction, multiplication, and division. The user enters two numbers and chooses the operation, and the calculator displays the result.</td>
+      <td>Python</td>
+      <td><img src="two.jpg" alt="simpleCalculator"></td>
+    </tr>
+  
+    <tr>
+      <th scope="row">Logistic Management System</th>
+      <td>A menu-driven program that manages cities, delivery routes, vehicle types, fuel consumption, and order costs. It helps calculate delivery distance, total fuel cost, and allows adding new delivery records.</td>
+      <td>C Programming</td>
+      <td><a href="https://github.com/UshaniKavisha/logistics-management-system.git">logisticManagementSystem</a></td>
+    </tr>
+    <tr>
+      <th scope="row">Library Management System</th>
+      <td>A menu-driven C program used to manage library books and member records. It allows adding new books, searching available books, issuing and returning books, and displaying library details. This system helps organize library data efficiently without using a database.</td>
+      <td>C Programming</td>
+      <td><a href="https://github.com/CSC1031/librarymanagementsystem-group-n.git">libraryManagementSystem</a></td>
+    </tr>
+  </tbody>
+</table>
+</section>
+<br><br>
+<hr >
+<section id="contact" class="contact">
+  <h4><b>CONTACT ME</b></h4>
+<form class="px-4 py-3">
+  <div class="mb-3">
+      <label>Name:</label><br>
+      <input type="name" class="form-control" placeholder="Enter your name">
+  </div>
+  <div class="mb-3">
+      <label for="exampleDropdownFormEmail1" class="form-label">Email:</label>
+      <input type="email" class="form-control" id="exampleDropdownFormEmail1" placeholder="Enter your email">
+  </div>
+    
+    <div class="mb-3">
+      <label class="form-label">Message:</label>
+      <input type="message" class="form-control" placeholder="Write your Message">
+    </div>
+    <br>
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+</section>
+<center>
+<footer class="footer"><br>
+  <p>Connect with me: </p>
+  <p><a href="https://github.com/UshaniKavisha">GitHub </a>|
+<a href="https://www.linkedin.com/in/ushani-palihena-1931a835a/"> linkedin </a></p><br>
+</footer>
+</center>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
